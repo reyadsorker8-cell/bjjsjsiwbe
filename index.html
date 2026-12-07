@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fantasy UI Card</title>
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #140b24;
+      font-family: 'Segoe UI', sans-serif;
+      color: #fff;
+    }
+
+    .fantasy-panel {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding: 16px 20px;
+      border-radius: 18px;
+      background: linear-gradient(145deg, #241042, #120824);
+      border: 2px solid #a855f7;
+      box-shadow: 0 0 25px rgba(168, 85, 247, 0.45);
+      max-width: 420px;
+      width: 90%;
+    }
+
+    .avatar-box {
+      width: 72px;
+      height: 72px;
+      border-radius: 14px;
+      background: #2e1454;
+      border: 1.5px solid #d8b4fe;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 12px;
+      color: #e9d5ff;
+      text-align: center;
+      flex-shrink: 0;
+    }
+
+    .info-box {
+      flex: 1;
+    }
+
+    .panel-title {
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: 0.6px;
+      color: #f3e8ff;
+      margin-bottom: 8px;
+      text-transform: uppercase;
+    }
+
+    .status-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: rgba(255, 255, 255, 0.06);
+      padding: 8px 12px;
+      border-radius: 10px;
+      margin-bottom: 8px;
+      font-size: 14px;
+      font-weight: 700;
+    }
+
+    .badge-pill {
+      background: #7e22ce;
+      color: #fff;
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-size: 11px;
+    }
+
+    .action-btn {
+      width: 100%;
+      padding: 8px;
+      border: none;
+      border-radius: 10px;
+      background: linear-gradient(90deg, #9333ea, #c084fc);
+      color: #fff;
+      font-weight: 700;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <div class="fantasy-panel">
+    <div class="avatar-box">Avatar<br />Slot</div>
+    <div class="info-box">
+      <div class="panel-title">Fantasy Status Panel</div>
+      <div class="status-row">
+        <span>Round #194</span>
+        <span class="badge-pill">ACTIVE</span>
+      </div>
+      <button class="action-btn" type="button">Start</button>
+    </div>
+  </div>
+</body>
+</html>
